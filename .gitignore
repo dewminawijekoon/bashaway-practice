@@ -1,6 +1,7 @@
 /*
 !/.gitignore
 !/CLAUDE.md
+!/README.md
 !/.claude/
 !/bashaway-test.sh
 !/bashaway-finish.sh
